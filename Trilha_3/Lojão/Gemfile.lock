@@ -7,6 +7,7 @@ GEM
     backport (1.1.2)
     backports (3.18.2)
     benchmark (0.1.0)
+    bigdecimal (4.1.3)
     builder (3.2.4)
     capybara (3.40.0)
       addressable
@@ -22,6 +23,7 @@ GEM
     concurrent-ruby (1.1.7)
     cpf_faker (1.3.0)
       clipboard
+    csv (3.3.7)
     cucumber (3.2.0)
       builder (>= 2.1.2)
       cucumber-core (~> 3.2.0)
@@ -44,7 +46,8 @@ GEM
       i18n (>= 1.6, < 2)
     ffi (1.13.1)
     gherkin (5.1.0)
-    httparty (0.21.0)
+    httparty (0.24.0)
+      csv
       mini_mime (>= 1.0.0)
       multi_xml (>= 0.5.2)
     i18n (1.8.5)
@@ -56,7 +59,8 @@ GEM
     mini_mime (1.1.5)
     multi_json (1.15.0)
     multi_test (0.1.2)
-    multi_xml (0.6.0)
+    multi_xml (0.9.1)
+      bigdecimal (>= 3.1, < 5)
     nokogiri (1.16.5-x86_64-linux)
       racc (~> 1.4)
     parallel (1.19.2)
